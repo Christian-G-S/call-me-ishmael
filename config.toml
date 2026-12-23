@@ -1,6 +1,7 @@
 baseurl = "https://christian-g-s.github.io/call-me-ishmael/"
 title = "Call Me Ishmael"
 theme = "castanet"
+publishDir = "docs"
 locale = "en-US"
 
 pagination.pagerSize = "9"
@@ -18,12 +19,12 @@ buildFuture = true
 [[Menu.Main]]
   name = "Life"
   identifier = "life"
-  url = "/blog/life/"
+  url = "blog/life/"
 
 [[Menu.Main]]
   name = "About"
   identifier = "about"
-  url = "/about"
+  url = "about/"
   
 [params]
   description = "A website built through Hugo and blogdown."

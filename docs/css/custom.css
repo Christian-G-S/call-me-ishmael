@@ -1,0 +1,46 @@
+/*body, 
+.site-wrapper {
+    background: linear-gradient(135deg, #CC5500 0%, #4D3B58 100%) !important;
+    background-image: linear-gradient(135deg, #CC5500 0%, #4D3B58 100%) !important;
+    background-attachment: fixed !important;
+}
+
+.container,
+.row,
+main,
+#content {
+    background: #FFCC80 !important; 
+    background-color: #FFCC80 !important;
+}
+
+.card,
+.episode-card,
+.post-container,
+article {
+    background: #ffffff !important; 
+    background-color: #ffffff !important;
+    border-top: 5px solid #ff5722 !important;
+}
+
+.well,
+.sidebar-module,
+.subscribe-banner {
+    background: linear-gradient(135deg, #CC5500 0%, #4D3B58 100%) !important;
+    background-image: linear-gradient(135deg, #CC5500 0%, #4D3B58 100%) !important;
+    border: none !important;
+}
+
+.well h3,
+.well h4,
+.well p,
+.subscribe-banner h2 {
+    color: #d1C4E9 !important;
+}
+
+.well .btn,
+.sidebar .btn-primary,
+.subscribe-banner .button {
+    background-color: #ff5722 !important;
+    border-color: #ff5722 !important;
+    color: #ffffff !important;
+}
