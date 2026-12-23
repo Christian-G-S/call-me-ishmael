@@ -27,7 +27,6 @@ buildFuture = true
   url = "about/"
   
 [params]
-  description = "A website built through Hugo and blogdown."
   custom_css = ["css/custom.css"]
   
   [[params.authors]]
